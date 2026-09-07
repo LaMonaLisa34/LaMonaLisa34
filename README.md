@@ -1,16 +1,72 @@
-## Hi there 👋
+# Mona van Willigen
 
-<!--
-**LaMonaLisa34/LaMonaLisa34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Conceptrice développeuse d’applications
 
-Here are some ideas to get you started:
+Je conçois des applications de bout en bout : analyse du besoin, architecture, expérience utilisateur, développement, tests et déploiement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mon parcours en architecture, en entrepreneuriat et dans le numérique m’a donné une approche transversale des projets. Je travaille actuellement sur des applications liées aux exigences non fonctionnelles : API Python, automatisation des tests, planification de traitements, interface React et CI/CD.
+
+## Environnement technique
+
+**Développement :** Python · JavaScript · React · Next.js · Astro · Symfony · Django  
+**Interface et styles :** HTML · CSS · SCSS · Tailwind CSS · Bootstrap  
+**API et données :** API REST · OpenAPI/Swagger · SQL  
+**DevOps et hébergement :** Docker · CI/CD · Apache · reverse proxy · Git  
+**Analyse d’audience :** Matomo  
+**Autres environnements :** Kubernetes · Elastic
+
+## Projets
+
+### Chevaux du Monde
+
+Encyclopédie multilingue des races équines comptant environ **850 pages** et accueillant **2 000 à 3 500 visiteurs par mois**. Gestion des contenus, recherche et optimisation SEO, avec un hébergement autogéré et des déploiements automatisés par CI/CD.
+
+**Symfony · Twig · Base de données relationnelle · SEO · CI/CD**
+
+![Démonstration de Chevaux du Monde](./assets/chevauxdumonde.gif)  
+[Visiter le site ↗](https://chevauxdumonde.com)
+
+### E-commerce de matériel informatique reconditionné
+
+Application Symfony comprenant la gestion des produits, du panier, des commandes, des paiements PayPal, des remboursements, des factures PDF et de l’administration.  
+
+**Symfony · Twig · Base de données relationnelle · SEO · CI/CD**
+
+![Démonstration de Synapstek](./assets/synapstek.gif)  
+[Visiter le site ↗](https://synapstek.fr/)
+
+### Galerie Kees van Willigen
+
+Galerie en ligne consacrée au peintre Kees van Willigen. Présentation de son parcours et de ses œuvres, avec une navigation en français et en anglais.
+
+**Next.js · Design · Multilingue**
+
+![Démonstration de la galerie Kees van Willigen](./assets/galerie-kees-van-willigen.gif)
+
+[Visiter la galerie ↗](https://gallery-kees-van-willigen.com/)
+
+
+### Alinéa
+
+Application de production de contenus structurés assistée par IA.
+
+Génération à partir de sources, de consignes et de modèles configurables, avec validation humaine. Projet de fin d’études en développement, conservé dans un dépôt privé.  
+
+[En cours de développement]
+
+### Vorpal Hexapode
+
+Fabrication et configuration d’un robot hexapode open source : impression 3D, assemblage mécanique, électronique et commande Bluetooth.
+![Vorpal Hexapode en mouvement](assets/VorpalHexapode.gif)
+
+## Certifications
+
+- **ISTQB Certified Tester Foundation Level (CTFL)**
+- **Scrum Master**
+- **SST** — Sauveteur secouriste du travail  
+
+## Contact
+
+[Portfolio](https://portfolio.mona-vanwilligen.com/)  
+[LinkedIn : Mona van Willigen](https://www.linkedin.com/in/mona-van-willigen-455b8b14a/)  
+Hérault · Disponible en avril 2027
