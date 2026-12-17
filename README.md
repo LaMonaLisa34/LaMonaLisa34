@@ -54,6 +54,18 @@ Génération à partir de sources, de consignes et de modèles configurables, av
 
 [En cours de développement]
 
+### OctoPlasma
+
+Widget KDE Plasma 6 pour monitorer les serveurs OctoPrint et les imprimantes 3D. Suivi de l'état de l'impression, prévisions de temps, contrôle des température, aperçu webcam, et intégration des prises TP-Link pour le contrôle de l'alimentation.
+
+**KDE Plasma · Qt 6 · QML · OctoPrint API**
+
+![Logo OctoPlasma](https://raw.githubusercontent.com/LaMonaLisa34/OctoPlasma/main/package/contents/images/scalable/apps/org.plasma.octoprint.svg)  
+![OctoPlasma en action](https://raw.githubusercontent.com/LaMonaLisa34/OctoPlasma/main/docs/screenshots/widget.png)
+
+[Consulter le projet ↗](https://github.com/LaMonaLisa34/OctoPlasma)  
+[Disponible sur KDE Store ↗](https://www.opendesktop.org/p/2384595/)
+
 ### Vorpal Hexapode
 
 Fabrication et configuration d’un robot hexapode open source : impression 3D, assemblage mécanique, électronique et commande Bluetooth.
