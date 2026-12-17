@@ -17,7 +17,7 @@ Mon parcours en architecture, en entrepreneuriat et dans le numérique m’a don
 
 ## Projets
 
-### Chevaux du Monde
+### <img src="./assets/Chevaux-du-Monde-logo.webp" alt="Logo Chevaux du Monde" width="32" style="vertical-align: middle; margin-right: 10px;"> Chevaux du Monde
 
 Encyclopédie multilingue des races équines comptant environ **850 pages** et accueillant **2 000 à 3 500 visiteurs par mois**. Gestion des contenus, recherche et optimisation SEO, avec un hébergement autogéré et des déploiements automatisés par CI/CD.
 
@@ -26,7 +26,7 @@ Encyclopédie multilingue des races équines comptant environ **850 pages** et a
 ![Démonstration de Chevaux du Monde](./assets/chevauxdumonde.gif)  
 [Visiter le site ↗](https://chevauxdumonde.com)
 
-### E-commerce de matériel informatique reconditionné
+### <img src="./assets/Synapstek-logo.webp" alt="Logo Synapstek" width="32" style="vertical-align: middle; margin-right: 10px;"> E-commerce de matériel informatique reconditionné
 
 Application Symfony comprenant la gestion des produits, du panier, des commandes, des paiements PayPal, des remboursements, des factures PDF et de l’administration.  
 
@@ -35,7 +35,7 @@ Application Symfony comprenant la gestion des produits, du panier, des commandes
 ![Démonstration de Synapstek](./assets/synapstek.gif)  
 [Visiter le site ↗](https://synapstek.fr/)
 
-### Galerie Kees van Willigen
+### <img src="./assets/KVW-logo.jpg" alt="Logo Galerie Kees van Willigen" width="32" style="vertical-align: middle; margin-right: 10px;"> Galerie Kees van Willigen
 
 Galerie en ligne consacrée au peintre Kees van Willigen. Présentation de son parcours et de ses œuvres, avec une navigation en français et en anglais.
 
@@ -46,7 +46,7 @@ Galerie en ligne consacrée au peintre Kees van Willigen. Présentation de son p
 [Visiter la galerie ↗](https://gallery-kees-van-willigen.com/)
 
 
-### Alinéa
+### <img src="./assets/Alinea-logo.png" alt="Logo Alinéa" width="32" style="vertical-align: middle; margin-right: 10px;"> Alinéa
 
 Application de production de contenus structurés assistée par IA.
 
@@ -54,7 +54,7 @@ Génération à partir de sources, de consignes et de modèles configurables, av
 
 [En cours de développement]
 
-### <img src="https://raw.githubusercontent.com/LaMonaLisa34/OctoPlasma/main/package/contents/images/scalable/apps/org.plasma.octoprint.svg" alt="Logo OctoPlasma" width="32" style="vertical-align: middle; margin-right: 10px;"> OctoPlasma
+### <img src="./assets/Octoplasma-logo.png" alt="Logo OctoPlasma" width="32" style="vertical-align: middle; margin-right: 10px;"> OctoPlasma
 
 Widget KDE Plasma 6 pour monitorer les serveurs OctoPrint et les imprimantes 3D. Suivi de l'état de l'impression, prévisions de temps, contrôle des température, aperçu webcam, et intégration des prises TP-Link pour le contrôle de l'alimentation.
 
@@ -65,7 +65,7 @@ Widget KDE Plasma 6 pour monitorer les serveurs OctoPrint et les imprimantes 3D.
 [Consulter le projet ↗](https://github.com/LaMonaLisa34/OctoPlasma)  
 [Disponible sur KDE Store ↗](https://www.opendesktop.org/p/2384595/)
 
-### Vorpal Hexapode
+### <img src="./assets/VorpalHexapode.gif" alt="Logo Vorpal Hexapode" width="32" style="vertical-align: middle; margin-right: 10px;"> Vorpal Hexapode
 
 Fabrication et configuration d’un robot hexapode open source : impression 3D, assemblage mécanique, électronique et commande Bluetooth.
 ![Vorpal Hexapode en mouvement](assets/VorpalHexapode.gif)
