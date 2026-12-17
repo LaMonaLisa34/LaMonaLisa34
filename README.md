@@ -26,7 +26,7 @@ Encyclopédie multilingue des races équines comptant environ **850 pages** et a
 ![Démonstration de Chevaux du Monde](./assets/chevauxdumonde.gif)  
 [Visiter le site ↗](https://chevauxdumonde.com)
 
-### <img src="./assets/Synapstek-logo.webp" alt="Logo Synapstek" width="32" style="vertical-align: middle; margin-right: 10px;"> E-commerce de matériel informatique reconditionné
+### <img src="./assets/Synapstek-logo-.webp" alt="Logo Synapstek" width="32" style="vertical-align: middle; margin-right: 10px;"> E-commerce de matériel informatique reconditionné
 
 Application Symfony comprenant la gestion des produits, du panier, des commandes, des paiements PayPal, des remboursements, des factures PDF et de l’administration.  
 
